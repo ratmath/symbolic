@@ -2,7 +2,7 @@
 
 > Symbolic algebra for RatMath: expressions, rewriting, solving and closed forms, with every step checked by the certified libraries. Part of the RatMath Shelf; numbers come from @ratmath/core (a peer dependency). ESM: `import * as symbolic from "@ratmath/symbolic"`.
 
-Built from 0.2.0, commit 3d5205d plus uncommitted changes. `file:line` is relative to the package root (also node_modules/@ratmath/symbolic/); on GitHub: https://github.com/ratmath/symbolic/blob/3d5205d/<file>#L<line>. Docs pages are under https://ratmath.com/symbolic/. Full types: index.d.ts.
+Built from 0.2.0, commit 81aa196. `file:line` is relative to the package root (also node_modules/@ratmath/symbolic/); on GitHub: https://github.com/ratmath/symbolic/blob/81aa196/<file>#L<line>. Docs pages are under https://ratmath.com/symbolic/. Full types: index.d.ts.
 
 Types: `type ExprLike = string | Expr | Tree | number | bigint | Rational`; `type AssumptionOne = string | [number | string | Rational, number | string | Rational] | RationalInterval | Region`; `type AssumptionSpec = Record<string, AssumptionOne | AssumptionOne[]>`; `type Sign = "positive" | "negative" | "zero" | "nonnegative" | "nonpositive" | "nonzero" | "unknown"`; `type RuleSet = Rule | RuleSet[] | readonly RuleSet[] | { readonly [name: string]: RuleSet }`
 
