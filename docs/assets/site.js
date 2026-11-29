@@ -1,8 +1,8 @@
 // Shared page furniture for the symbolic docs: the contents column, the theme
 // switch and the code boxes. Add each topic page to PAGES as it is written.
 
-import * as A from "./symbolic.js?v=71c4a74703";
-import { mountRunboxes } from "./runbox.js?v=71c4a74703";
+import * as A from "./symbolic.js?v=b2c1e8b3b7";
+import { mountRunboxes } from "./runbox.js?v=b2c1e8b3b7";
 
 export { A };
 
